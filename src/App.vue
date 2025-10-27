@@ -5,7 +5,7 @@
       <div class="max-w-7xl mx-auto px-6 py-6">
         <div class="flex items-center justify-between">
           <div>
-            <h1 class="text-2xl font-bold text-gray-900">Todo List</h1>
+            <h1 class="text-2xl font-bold text-gray-900">📒 Todo List</h1>
             <p class="text-sm text-gray-500 mt-1">Vue3 + Pinia + TypeScript</p>
           </div>
           <button
@@ -81,7 +81,7 @@
     <footer class="bg-white border-t border-gray-200 flex-shrink-0">
       <div class="max-w-7xl mx-auto px-6 py-4">
         <div class="flex items-center justify-between text-sm text-gray-500">
-          <p>© 2025 Todo App. Vue3 Portfolio Project.</p>
+          <p>© 2025 Todo App. Vue3 Project.</p>
           <div class="flex gap-4">
             <span>전체 {{ todoStore.todos.length }}개</span>
             <span>•</span>
